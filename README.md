@@ -42,3 +42,5 @@ Industrial usage
 Dust Detected → Controller → Motor ON → Brush Rotates → Panel Cleaned
 ## Conclusion
 The Smart Solar Panel Cleaner is an efficient and sustainable solution that ensures maximum energy generation by keeping solar panels clean automatically.
+## Author
+Shaik Mabunisa
